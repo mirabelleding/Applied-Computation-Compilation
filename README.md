@@ -18,8 +18,8 @@ A collection of applied studies in machine learning and statistical modelling, o
 
 | Area | Focus |
 |---|---|
-| [Machine Learning](some_case_studies/#machine-learning) | Regression, classification, feature engineering, and model evaluation. |
-| [Statistical Modelling](some_case_studies/#statistical-modelling) | Monte Carlo simulation, uncertainty analysis, and revenue optimization. |
+| [Machine Learning](some_case_studies/#machine-learning) | Regression, classification, clustering, feature engineering, ensemble learning, and model evaluation. |
+| [Statistical Modelling](some_case_studies/#statistical-modelling) | Statistical analysis, regression modelling, Monte Carlo simulation, uncertainty analysis, and optimization. |
 
 
 ## Related Repositories

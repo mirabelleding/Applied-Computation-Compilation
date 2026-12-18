@@ -27,3 +27,4 @@ The collection explores prediction, probabilistic inference, optimization, and d
 
 - [Deep-Learning-Compilation](https://github.com/mirabelleding/Deep-Learning-Compilation) — A compilation of deep learning implementations exploring neural network architectures, model development, hyperparameter optimization, and performance evaluation.
 - [DCGAN-Human-Face](https://github.com/mirabelleding/DCGAN-Human-Face) — Synthetic human-face generation using deep convolutional generative adversarial networks.
+- [Ensemble-Learning-Dota-2](https://github.com/mirabelleding/Ensemble-Learning-Dota-2) — Heterogeneous ensemble learning for match outcome prediction.
